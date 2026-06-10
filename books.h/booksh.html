@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title>Books.h</title>
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.6.0/css/all.min.css">   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <header>
+
+      <div class="topbar bg-dark text-white py-1">
+         <div class="container d-flex justify-content-between align-items-center gap-2 flex-wrap ">
+            <ul class="list-unstyled d-flex gap-3 mb-0">
+               <li><a href="#" class="text-white text-decoration-none"> <i class="fa-brands fa-facebook-f"></i> Facebook</a></li>
+               <li><a href="#" class="text-white text-decoration-none"> <i class="fa-brands fa-x-twitter"></i> Twitter</a></li>
+               <li><a href="#"class="text-white text-decoration-none" ><i class="fa-brands fa-instagram"></i> Instagram</a></li>
+               <li><a href="#" class="text-white text-decoration-none"><i class="fa-brands fa-tiktok"></i> TikTok</a></li>
+            </ul>
+            <p class="mb-0 small text-center">Gratis ongkir pembelian di atas Rp150.000 — berlaku hari ini!</p>
+         </div>
+      </div>
+      
+      <div class="navbar-main py-3 shadow-sm">
+         <div class="container">
+            <div class="row align-items-center g-3">
+               <div class="col-6 col-md-2">
+               <a href="#">
+                  <img src="images/logo.png" alt="Books.h Logo">
+               </a>
+            </div>
+            <div class="col-12 col-md-7 order-3 order-md-2">
+              <div class="input-group">
+                  <input type="text" class="form-control" placeholder="Cari buku, penulis, atau kategori...">
+                  <button type="submit" class="btn btn-primary">Cari</button>
+              </div>
+            </div>
+            <div class="col-6 col-md-3 order-2 order-md-3 d-flex justify-content-end gap-2">
+               <a href="#" class="btn btn-outline-secondary">🛒 Keranjang</a>
+               <a href="#" class="btn btn-primary">Masuk</a>
+            </div>
+            </div>
+         </div>
+      </div>
+
+      <nav class="navbar navbar-expand-lg navbar-light bg-light">
+         <div class="container">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+               <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                  <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                     <li class="navbar-item"><a class="nav-link active" aria-current="page" href="index.html">Beranda</a></li>
+                     <li class="navbar-item"><a class="nav-link" href="#">Buku</a></li>
+                     <li class="navbar-item"><a class="nav-link" href="#">Alat Tulis</a></li>
+                     <li class="navbar-item"><a class="nav-link" href="#">Hobi & Kerajinan</a></li>
+                     <li class="navbar-item"><a class="nav-link" href="#">Mainan Edukatif</a></li>
+                     <li class="navbar-item"><a class="nav-link" href="#">Promo</a></li>
+                  </ul>
+               </div>
+            </div>
+         </div> 
+      </nav>
+
+   </header>
+
+
+
+
+   <section class="banner">
+         <div class="container">
+            <div class="row flex-lg-row-reverse align-items-center g-5 py-5">
+               <div class="col-10 col-sm-8 col-lg-6">
+                  <img src="images/banner.jpg" alt="Books.h" class="d-block mx-lg-auto img-fluid rounded">
+               </div>
+               <div class="col-lg-6">
+                  <h1 class="display-5 fw-bold lh-1 mb-3">Raih Buku Impianmu </h1>
+                  <p class="lead">Mulai dari buku pelajaran, filsafat, puisi, sejarah, sejarah yang disembunyikan, buku luar negeri, dalam negeri , luar antariksa, intinya semua buku yang pernah eksis di dunia ini ada di Books.h</p>
+                  <button class="btn btn-primary">Lihat Semua Buku</button>
+               </div>
+            </div>
+      </div>
+   </section>
+
+
+   <section class="popular-categories py-5">
+      <div class="container">
+         <div class="text-center mb-4">
+            <h2>Kategori <strong>Populer</strong></h2>
+            <span>Temukan buku sesuai minatmu</span>
+         </div>
+         <div class="row row-cols-2 row-cols-md-4 g-4">
+            <div class="col">
+               <div class="card card-cat h-100 text-center p-3 border-0 shadow-sm">
+                  <img src="images/cat-fiksi.jpg" alt="Fiksi" class="mx-auto mb-3">
+                  <h5>Fiksi & Novel</h5>
+                  <p class="small text-muted mb-0">Dari romance hingga thriller, nikmati cerita terbaik pilihan editor kami.</p>
+               </div>
+            </div>
+            <div class="col">
+               <div class="card card-cat h-100 text-center p-3 border-0 shadow-sm">
+                  <img src="images/cat-nonfiksi.jpg" alt="Non-Fiksi" class="mx-auto mb-3">
+                  <h5>Non-Fiksi</h5>
+                  <p class="small text-muted mb-0">Biografi, sejarah, sains, dan pengetahuan umum untuk wawasanmu.</p>
+               </div>
+            </div>
+            <div class="col">
+               <div class="card card-cat h-100 text-center p-3 border-0 shadow-sm">
+                  <img src="images/cat-anak.jpg" alt="Anak" class="mx-auto mb-3">
+                  <h5>Buku Anak</h5>
+                  <p class="small text-muted mb-0">Cerita bergambar dan buku edukatif untuk tumbuh kembang si kecil.</p>
+               </div>
+            </div>
+            <div class="col">
+               <div class="card h-100 card-cat text-center p-3 border-0 shadow-sm">
+                  <img src="images/cat-hobi.jpg" alt="Hobi" class="mx-auto mb-3">
+                  <h5>Hobi & Kerajinan</h5>
+                  <p class="small text-muted mb-0">Alat-alat melukis, merajut, berkebun, dan ratusan hobi lainnya.</p>
+               </div>
+            </div>
+            
+         </div>
+         <div class="text-center mt-4">
+            <a class="btn btn-outline-primary" href="#">Lihat Semua Kategori</a>
+         </div>
+      </div>
+   </section>
+
+
+   <section class="kenapa-sigma py-5">
+      <div class="container">
+         <div class="text-center mb-4">
+            <h2>Kenapa <strong>Books.h?</strong></h2>
+            <span class="small text-muted mb-0">Belanja buku lebih mudah dan menyenangkan</span>
+         </div>
+         <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+            <div class="col">
+               <div class="d-flex g-3">
+                  <div>
+                     <h5>Pengiriman Cepat</h5>
+                     <p class="small text-muted mb-0">Pesanan dikirim dalam 1–3 hari kerja ke seluruh Indonesia.</p>
+                  </div>
+               </div>
+            </div>
+            <div class="col">
+               <div class="d-flex g-3">
+                  <div>
+                     <h5>100% Original</h5>
+                     <p class="small text-muted mb-0">Semua buku bergaransi keaslian, langsung dari penerbit resmi.</p>
+                  </div>
+            </div>
+            </div>
+            <div class="col">
+               <div class="d-flex g-3">
+               <div>
+                  <h5>Retur 7 Hari</h5>
+                  <p class="small text-muted mb-0">Tidak puas? Kembalikan dalam 7 hari, kami proses tanpa ribet.</p>
+               </div>
+               </div>
+            </div>
+            <div class="col">
+               <div class="d-flex g-3">
+                  <div>
+                     <h5>CS Responsif</h5>
+                     <p class="small text-muted mb-0">Tim kami siap membantu setiap hari dari pukul 08.00–21.00.</p>
+                  </div>
+               </div>
+            </div>
+            <div class="col">
+               <div class="d-flex g-3">
+                  <div>
+                     <h5>Program Member</h5>
+                     <p class="small text-muted mb-0">Kumpulkan poin setiap pembelian dan tukar dengan diskon menarik.</p>
+                  </div>
+               </div>
+            </div>
+            <div class="col">
+               <div class="d-flex g-3">
+                  <div>
+                     <h5>Pembayaran Aman</h5>
+                     <p class="small text-muted mb-0">Transaksi terenkripsi, mendukung transfer, QRIS, dan kartu kredit.</p>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+   </section>
+
+   <section class="produk-sigma py-5">
+      <div class="container">
+         <div class="text-center mb-4">
+            <h2>Buku <strong>Terlaris</strong></h2>
+            <span class="small text-muted mb-0">Pilihan pembaca setia Books.h bulan ini</span>
+         </div>
+         <div class="row row-cols-2 row-cols-md-4 g-4">
+            <div class="col">
+               <div class="card card-buku h-100 p-3 border-0 shadow-sm">
+                  <img src="images/buku1.jpg" alt="Buku 1" class="my-3">
+                  <h6 class="mb-1">Cosmos</h6>
+                  <span class="small text-muted mb-0">Carl Sagan</span>
+                  <span class="fw-bold text-primary">Rp 160.000</span>
+               </div>
+            </div>
+            <div class="col">
+               <div class="card card-buku h-100 p-3 border-0 shadow-sm">
+                  <img src="images/buku2.jpg" alt="Buku 2" class="my-3">
+                  <h6 class="mb-1">Atomic Habits</h6>
+                  <span class="small text-muted mb-0">James Clear</span>
+                  <span class="fw-bold text-primary">Rp 138.000</span>
+               </div>
+            </div>            
+            <div class="col">
+               <div class="card card-buku h-100 p-3 border-0 shadow-sm">
+                 <img src="images/buku3.jpg" alt="Buku 3" class="my-3">
+                  <h6 class="mb-1">The Brothers Karamazov</h6>
+                  <span class="small text-muted mb-0">Fyodor Dostoyevsky</span>
+                  <span class="fw-bold text-primary">Rp 325.000</span>
+               </div>
+            </div>               
+            <div class="col">
+               <div class="card card-buku h-100 p-3 border-0 shadow-sm">
+                  <img src="images/buku4.jpg" alt="Buku 4" class="my-3">
+                  <h6 class="mb-1">Kingdom Come:DC</h6>
+                  <span class="small text-muted mb-0">Mark Waid</span>
+                  <span class="fw-bold text-primary">Rp 141.000</span>
+               </div>
+            </div>
+            <div class="col">
+               <div class="card card-buku h-100 p-3 border-0 shadow-sm">
+                  <img src="images/buku5.jpg" alt="Buku 5" class="my-3">
+                  <h6 class="mb-1">Never Flinch</h6>
+                  <span class="small text-muted mb-0">Stephen King</span>
+                  <span class="fw-bold text-primary">Rp 211.000</span>
+               </div>
+            </div>    
+            <div class="col">
+               <div class="card card-buku h-100 p-3 border-0 shadow-sm">
+                  <img src="images/buku6.jpg" alt="Buku 6" class="my-3">
+                  <h6 class="mb-1">The Psychology of Money</h6>
+                  <span class="small text-muted mb-0">Morgan Housel</span>
+                  <span class="fw-bold text-primary">Rp 118.000</span>
+               </div>
+            </div>
+            <div class="col">
+               <div class="card card-buku h-100 p-3 border-0 shadow-sm">
+                  <img src="images/buku7.jpg" alt="Buku 7" class="my-3">
+                  <h6 class="mb-1">Project Hail Mary</h6>
+                  <span class="small text-muted mb-0">Andy Weir</span>
+                  <span class="fw-bold text-primary">Rp 159.000</span>
+               </div>
+            </div>
+            <div class="col">
+               <div class="card card-buku h-100 p-3 border-0 shadow-sm" >
+                  <img src="images/buku8.jpg" alt="Buku 8" class="my-3">
+                  <h6 class="mb-1">The Jakarta Method</h6>
+                  <span class="small text-muted mb-0">Vincent Bevis</span>
+                  <span class="fw-bold text-primary">Rp 199.000</span>
+               </div>
+            </div>                                           
+         </div>
+      </div>
+   </section>
+
+   <section class="testimonia-sigma py-5">
+      <div class="container">
+         <div class="text-center mb-4">
+            <h3>Kata Pembaca Kami</h3>
+         </div>
+         <div class="testimoni-list">
+            <div class="h-100 border-0 shadow-sm p-4">
+               <div class="d-flex testimoni align-items-center gap-3 mt-auto mb-3">
+                  <img src="images/user1.png" alt="Pembaca">
+                  <div>
+                     <span class="d-block">R. K. John</span>
+                     <small class="small text-muted">12 Mei 2024</small>
+                  </div>
+               </div>
+               <p>Koleksinya lengkap, dari yang normies sampe yang elitis ada. Pokoknya berasa elit banget belanja di sini. Udah gitu pelayanannya juga sangat ramah dan sigma. Hidup  Books.h!</p>
+            </div>
+         </div>
+      </div>
+   </section>
+
+   <section class="newsletter py-5">
+      <div class="container">
+         <div class="row align-items-center g-4">
+            <div class="col-12 col-md-6">
+               <h3 class="fw-bold">Dapatkan Rekomendasi Buku Tiap Minggu</h3>
+               <p>Daftarkan email kamu dan nikmati kupon diskon 10% untuk pembelian pertama.</p>
+            </div>
+            <div class="col-12 col-md-6">
+               <div class="input-group">
+                  <input type="email" class="form-control" placeholder="Masukkan email anda">
+                  <a class="btn btn-primary" href="#">Daftar Sekarang</a>
+               </div>
+            </div>
+         </div>
+      </div>
+   </section>
+
+   <footer class="bg-dark text-white pt-5 pb-3">
+      <div class="container">
+         <ul class="footer-social list-unstyled d-flex justify-content-center gap-4 mb-4">
+            <li><a href="#" class="text-white text-decoration-none"> <i class="fa-brands fa-facebook-f"></i> Facebook</a></li>
+               <li><a href="#" class="text-white text-decoration-none"> <i class="fa-brands fa-x-twitter"></i> Twitter</a></li>
+               <li><a href="#"class="text-white text-decoration-none" ><i class="fa-brands fa-instagram"></i> Instagram</a></li>
+               <li><a href="#" class="text-white text-decoration-none"><i class="fa-brands fa-tiktok"></i> TikTok</a></li>
+         </ul>
+
+         <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4 mb-4">
+            <div class="footer-col">
+               <h6>Hubungi Kami</h6>
+               <p class="small text-white-50 mb-0">J. Sudirman No. 45,<br>
+                  Jakarta Pusat, DKI Jakarta<br>
+                  0812-3456-7890</p>
+            </div>
+            <div class="footer-col">
+               <h6>Informasi</h6>
+               <ul class="list-unstyled">
+                  <li><a class="small text-white-50 mb-0 text-decoration-none" href="#">Tentang Kami</a></li>
+                  <li><a class="small text-white-50 mb-0 text-decoration-none" href="#">Syarat & Ketentuan</a></li>
+                  <li><a class="small text-white-50 mb-0 text-decoration-none" href="#">Kebijakan Privasi</a></li>
+                  <li><a class="small text-white-50 mb-0 text-decoration-none" href="#">Blog</a></li>
+                  <li><a class="small text-white-50 mb-0 text-decoration-none" href="#">Karir</a></li>
+               </ul>
+            </div>
+            <div class="footer-col">
+               <h6>Layanan</h6>
+               <ul class="list-unstyled">
+                  <li><a class="small text-white-50 mb-0 text-decoration-none" href="#">Cek Pesanan</a></li>
+                  <li><a class="small text-white-50 mb-0 text-decoration-none" href="#">Retur & Refund</a></li>
+                  <li><a class="small text-white-50 mb-0 text-decoration-none" href="#">Program Member</a></li>
+                  <li><a class="small text-white-50 mb-0 text-decoration-none" href="#">Kerjasama Penerbit</a></li>
+                  <li><a class="small text-white-50 mb-0 text-decoration-none" href="#">Bantuan</a></li>
+               </ul>
+            </div>
+            <div class="footer-col">
+               <h6>Tentang Books.h</h6>
+               <p class="small text-white-50 mb-0">Books and Hobbies — toko buku online pilihan keluarga Indonesia sejak 2020.</p>
+            </div>
+         </div>
+         <hr>
+         <div class="footer-copyright">
+            <p class="text-center small text-white-50 mb-0">© 2026 Books.h — Books and Hobbies. Hak cipta dilindungi.</p>
+         </div>
+
+      </div>
+   </footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

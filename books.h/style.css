@@ -1,0 +1,48 @@
+:root {
+  --bs-primary: #E8741A;
+  --bs-primary-rgb: 232, 116, 26;
+}
+
+.btn-primary {
+  --bs-btn-bg: #E8741A;
+  --bs-btn-border-color: #E8741A;
+  --bs-btn-hover-bg: #C95E0C;
+  --bs-btn-hover-border-color: #C95E0C;
+  --bs-btn-active-bg: #C95E0C;
+}
+
+.btn-outline-primary {
+  --bs-btn-color: #E8741A;
+  --bs-btn-border-color: #E8741A;
+  --bs-btn-hover-bg: #E8741A;
+  --bs-btn-hover-color: #ffffff;
+  --bs-btn-active-bg: #C95E0C;
+}
+
+.text-primary {
+  color: #E8741A !important;
+}
+
+.card-buku img {
+  height: 150px;
+  width: 100%;
+  object-fit: contain;
+}
+
+.card-cat img{
+  height: 100px;
+  width: 100%;
+  object-fit: contain;
+}
+.testimoni img{
+    height: 50px;
+    width: 50px;
+    object-fit: contain;
+    border-radius:100%;
+}
+
+.navbar-main img{
+    height: 60px;
+    width: 60px;
+    object-fit: contain;
+}
